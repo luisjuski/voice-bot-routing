@@ -1,0 +1,19 @@
+[project]
+name = "voice-bot-routing"
+version = "0.1.0"
+description = "Voice bot that identifies a customer's contract and routes the call to the right team"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pipecat-ai[groq,kokoro,runner,silero,webrtc]==1.19.0",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
