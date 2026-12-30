@@ -7,6 +7,11 @@ customer needs and announces the right team for the transfer. Built with Python 
 [Pipecat](https://github.com/pipecat-ai/pipecat). All companies, customers and contracts
 are fictional.
 
+
+
+https://github.com/user-attachments/assets/bdf74f0d-3161-4fff-ac83-50a4be962012
+
+
 ```mermaid
 flowchart LR
     A[Caller] -->|WebRTC audio| B[Whisper<br/>speech to text]
